@@ -1,0 +1,4 @@
+# Marp CLI configuration
+# https://github.com/marp-team/marp-cli#configuration-file
+
+html: true          # allow inline HTML in slides (needed for image layout classes)

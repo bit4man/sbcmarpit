@@ -1,0 +1,15 @@
+{
+  "name": "sbcmarpit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marp slide deck – Single Board Computers for FredLUG",
+  "scripts": {
+    "build": "marp copilot/SBC-for-Fredlug-outline.md -o copilot/SBC-for-Fredlug-outline.html --html",
+    "watch": "marp --watch copilot/SBC-for-Fredlug-outline.md -o copilot/SBC-for-Fredlug-outline.html --html",
+    "pdf":   "marp copilot/SBC-for-Fredlug-outline.md -o copilot/SBC-for-Fredlug-outline.pdf  --html",
+    "pptx":  "marp copilot/SBC-for-Fredlug-outline.md -o copilot/SBC-for-Fredlug-outline.pptx --html"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^4"
+  }
+}
