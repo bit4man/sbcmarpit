@@ -842,10 +842,10 @@ Software stack maturity varies — Hailo+RPi 5 is the most polished option today
 <img class="slide-image" style="left:62%; top:12%; width:35%; height:38%; object-fit:contain" src="../pictures/Geekom%20NUC.png" />
 <img class="slide-image" style="left:62%; top:54%; width:35%; height:38%; object-fit:contain" src="../pictures/SuperMicro%20NUC.png" />
 
-- INTEL discountinued NUC in July 2023
+- INTEL discontinued NUC in July 2023
 - Passed the product and trademarks to ASUS
-  - Manufactors ASUS NUC - Replacing Gen10-13
-- Other manufactors producing similar mini PCs
+  - Manufactures ASUS NUC - Replacing Gen10-13
+- Other manufacturers producing similar mini PCs
 	- Geekom: GEEKOM IT12 Mini PC (Intel i7)
 	- Supermicro SYS-E100-13AD-*
 
