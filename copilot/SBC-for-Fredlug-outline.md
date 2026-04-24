@@ -5,6 +5,7 @@ paginate: true
 size: 16:9
 class: invert
 invert: true
+transition: iris-in
 ---
 
 <style>
@@ -294,6 +295,10 @@ footer {
 	overflow: hidden;
 	text-overflow: ellipsis;
 	max-width: calc(100% - 4em);
+}
+
+section.invert {
+	background: linear-gradient(135deg, #1e2e3a 0%, #0d1117 100%) !important;
 }
 </style>
 
