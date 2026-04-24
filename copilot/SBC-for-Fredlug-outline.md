@@ -878,11 +878,11 @@ Software stack maturity varies — Hailo+RPi 5 is the most polished option today
 	- Beelink
 
 ---
-<!-- _class: invert -->
+<!-- _class: invert with-right-image -->
 # The NUC that was - to the NUC of today
 
-![bg right vertical](../pictures/Geekom%20NUC.png)
-![bg right](../pictures/SuperMicro%20NUC.png)
+<img class="slide-image" style="left:62%; top:12%; width:35%; height:38%; object-fit:contain" src="../pictures/Geekom%20NUC.png" />
+<img class="slide-image" style="left:62%; top:54%; width:35%; height:38%; object-fit:contain" src="../pictures/SuperMicro%20NUC.png" />
 
 - INTEL discontinued NUC in July 2023
 - Passed the product and trademarks to ASUS
