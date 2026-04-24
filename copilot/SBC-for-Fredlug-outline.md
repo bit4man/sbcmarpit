@@ -399,6 +399,18 @@ section.invert {
 
 ---
 
+# Not a microcontroller
+
+- Micro-controllers can often be confused for SBCs, but they are not
+<br/>
+- Very small memory footprint, often with no OS
+- Microcontrollers are extremely simple (when compared) and slow by comparison
+- Often built to do one task, and only one task
+- No storage device except for a small onboard nonvolatile memory area
+- An ESP32 may have only a few MB total, while many SBCs start at several GB of RAM
+
+---
+
 <!-- _class: invert with-large-image -->
 # SBC vs 1990s PC
 
@@ -500,28 +512,10 @@ Or in plain english, they're getting really useful - not just a niche.
 | Cost & Accessibility | Low cost and broadly accessible to hobbyists and educators | Historically expensive, with high-end systems still costly today |
 
 ---
-
-# You’ve probably heard of a few of these SBCs
-
-- Raspberry Pi
-- Nano Pi
-- Orange Pi
-- Banana Pi
-- NUC
-- BeagleBoard
-
----
-
-# Not a microcontroller
-
-- Micro-controllers can often be confused for SBCs, but they are not
-<br/>
-- Very small memory footprint, often with no OS
-- Microcontrollers are extremely simple (when compared) and slow by comparison
-- Often built to do one task, and only one task
-- No storage device except for a small onboard nonvolatile memory area
-- An ESP32 may have only a few MB total, while many SBCs start at several GB of RAM
-
+<!--
+_class: invert lead
+-->
+# Popular SBC Brands
 ---
 
 # Popular Brands
@@ -643,7 +637,6 @@ Or in plain english, they're getting really useful - not just a niche.
 </div>
 
 ---
-
 # Popular Brands
 
 <div class="brand-grid">
@@ -692,24 +685,6 @@ Or in plain english, they're getting really useful - not just a niche.
 
 ---
 
-# Vendor ecosystem risk
-
-- **Support longevity** — some boards get firmware and kernel updates for 2–3 years, then go quiet
-- **Documentation** — quality ranges from excellent (RPi) to sparse PDFs written in Chinese
-- **Reach** — many budget vendors (Orange Pi, Banana Pi, Rock Pi) are Chinese companies; forums, wikis, and support channels may be slow or inaccessible outside China
-- **Supply chain** — availability can disappear suddenly; cases, accessories, and spare parts often follow
-
-<!--
-Longevity examples to mention:
-- Banana Pi BPI-M1 (2014): community largely moved on within 2–3 years; mainline kernel support lagged for years
-- Orange Pi One/PC (2015–16): manufacturer pivoted to newer models quickly; original boards left with minimal updates
-- Rockchip RK3188 boards (2013–14): driver and firmware support ended abruptly as Rockchip moved to RK3288/RK3399
-- Contrast: Raspberry Pi Foundation has committed to long-term support — RPi 4 (2019) still fully supported in 2026
-- BeagleBone Black (2013) still receives kernel updates — open hardware and TI backing helped
--->
-
----
-
 # What to look for when comparing
 
 - More boards now include NPUs for AI acceleration
@@ -720,6 +695,7 @@ Longevity examples to mention:
 * Price - let's not forget price
 
 ---
+
 # The affordable isn't so affordable anymore
 
 <div style="display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:0.4em; height:88%">
@@ -742,6 +718,25 @@ Longevity examples to mention:
 </div>
 
 ---
+
+# Vendor ecosystem risk
+
+- **Support longevity** — some boards get firmware and kernel updates for 2–3 years, then go quiet
+- **Documentation** — quality ranges from excellent (RPi) to sparse PDFs written in Chinese
+- **Reach** — many budget vendors (Orange Pi, Banana Pi, Rock Pi) are Chinese companies; forums, wikis, and support channels may be slow or inaccessible outside China
+- **Supply chain** — availability can disappear suddenly; cases, accessories, and spare parts often follow
+
+<!--
+Longevity examples to mention:
+- Banana Pi BPI-M1 (2014): community largely moved on within 2–3 years; mainline kernel support lagged for years
+- Orange Pi One/PC (2015–16): manufacturer pivoted to newer models quickly; original boards left with minimal updates
+- Rockchip RK3188 boards (2013–14): driver and firmware support ended abruptly as Rockchip moved to RK3288/RK3399
+- Contrast: Raspberry Pi Foundation has committed to long-term support — RPi 4 (2019) still fully supported in 2026
+- BeagleBone Black (2013) still receives kernel updates — open hardware and TI backing helped
+-->
+
+---
+
 # It's not just the board
 
 ![bg vertical right:35% width:400px A Raspberry PI5 Powersupply](../pictures/rpi5-powersupply.jpg)
@@ -766,7 +761,16 @@ Longevity examples to mention:
 - Case
 - Real time clock
 
-<!-- I bought this "$150" Orange Pi 5 Plus for close to $500 with case, NVMe, wifi etc. Be careful when comparing price and features! -->
+<!--
+I bought this "$150" Orange Pi 5 Plus for close to $500 with case, NVMe, wifi etc. Be careful when comparing price and features!
+
+Storage options explained:
+- SD card: removable flash card, cheapest and most flexible — swap the card to change OS. Slower than other options and wears out faster under heavy writes. Use a high-endurance or A2-rated card, not the cheap ones from the checkout lane.
+- eMMC: soldered or module-based flash, directly on the board. Much faster and more reliable than SD card. Not removable in most designs — you commit to one OS install, but it behaves more like a real drive.
+- M.2 NVMe SSD: fastest option by far, similar to what's in a modern laptop. Not all SBCs support it natively — check the board specs. Adds cost but makes the board feel like a real desktop for storage-heavy workloads.
+
+Quick rule of thumb: SD card for tinkering and OS swapping, eMMC for a stable daily-driver setup, NVMe when you need real storage performance.
+-->
 
 ---
 
