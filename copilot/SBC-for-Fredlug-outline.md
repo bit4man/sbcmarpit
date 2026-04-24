@@ -1,5 +1,5 @@
 ---
-marp: false
+marp: true
 theme: gaia
 paginate: true
 size: 16:9
@@ -26,12 +26,12 @@ section::before {
 
 section h1 {
 	position: absolute;
-	top: 0.55rem;
+	top: 0.35rem;
 	left: 2.6rem;
 	right: 2.6rem;
 	margin: 0;
 	font-size: 1.2em;
-	line-height: 1.02;
+	line-height: 1.2;
 	white-space: nowrap;
 	overflow: hidden;
 	text-overflow: clip;
@@ -444,8 +444,6 @@ And they are very affordable: from about $30 to thousands, with many solid optio
 
 Or in plain english, they're getting really useful - not just a niche.
 
-
-
 ---
 
 # Linux and SBCs
@@ -689,6 +687,76 @@ Or in plain english, they're getting really useful - not just a niche.
 - Better thermal design with heatsinks, fan options, and chassis design
 - Some boards are embracing open hardware and open firmware, including RISC-V work
 - There is always a tradeoff between price, features, and support
+* Price - let's not forget price
+
+---
+# The affordable isn't so affordable anymore
+
+<div style="display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:0.4em; height:88%">
+<div style="display:flex; flex-direction:column; align-items:center">
+<span style="font-size:0.7em; font-weight:bold; margin-bottom:0.2em">RPi 3B</span>
+<img src="../pictures/Raspberry%20Pi%203b%20price%20history.png" style="width:100%; flex:1; object-fit:contain">
+</div>
+<div style="display:flex; flex-direction:column; align-items:center">
+<span style="font-size:0.7em; font-weight:bold; margin-bottom:0.2em">RPi 4B</span>
+<img src="../pictures/Raspberry%20Pi%204b%20price%20history.png" style="width:100%; flex:1; object-fit:contain">
+</div>
+<div style="display:flex; flex-direction:column; align-items:center">
+<span style="font-size:0.7em; font-weight:bold; margin-bottom:0.2em">Pi Zero 2W</span>
+<img src="../pictures/Raspberry%20Pi%20Zero%202W%20price%20history.png" style="width:100%; flex:1; object-fit:contain">
+</div>
+<div style="display:flex; flex-direction:column; align-items:center">
+<span style="font-size:0.7em; font-weight:bold; margin-bottom:0.2em">RPi 5 (8GB)</span>
+<img src="../pictures/Rpi5%208GB%20Price%20history.png" style="width:100%; flex:1; object-fit:contain">
+</div>
+</div>
+
+---
+# It's not just the board
+
+![bg right:35% w:400](../pictures/OrangePi5Plus.jpg)
+
+## You'll need more to just use it
+- Keyboard/Mouse
+- Monitor (HDMI)
+- Powersupply
+- High performing SDCard (not the cheap ones)
+
+## Optional but good to have
+- M.2 NVMe
+- eMMC (instead of sdcard)
+- WiFi module
+- Case
+- Real time clock
+
+<!-- I bought this "$150" Orange Pi 5 Plus for close to $500 with case, NVMe, wifi etc. Be careful when comparing price and features! -->
+
+---
+<!--
+.footer: https://www.dell.com/en-us/shop/wyse-endpoints-and-software/wyse-5070-thin-client/spd/wyse-5070-thin-client
+-->
+# Popular SBCs are staying high
+
+![bg right:40% width:500](../pictures/Wyse%205070.png)
+
+## The Wyse 5070
+
+- Price $811 - does include power, case.
+- You need to add
+	+ Memory
+	+ Storage (NVMe)
+	+ Size eMMC for need (is 16G going to be enough?)
+	+ Other: 10G SFP+ NIC and much more
+
+---
+# SBCs are cheaper if ...
+
+- You don't add every feature that your traditional PC/laptop has
+- Spending $300 + case + memory + SDCARD + ....... = $$$$
+
+Is this affordable Linux computing in 2026?
+
+* Only if you compare to the prices of traditional gaming desktops.
 
 ---
 
@@ -727,9 +795,33 @@ Or in plain english, they're getting really useful - not just a niche.
 
 ---
 
+<!-- _class: invert dense-table -->
+# NPU-capable SBCs — what's out there
+
+| **Board** | **NPU** | **Performance** | **Notes** |
+| --- | --- | --- | --- |
+| RPi 5 + Hailo-8L AI Kit | Hailo-8L | 13 TOPS | ~$70 add-on, best-documented consumer option |
+| RPi 5 + Hailo-8 | Hailo-8 | 26 TOPS | ~$100 add-on |
+| Rockchip RK3588 boards | Built-in | 6 TOPS | Orange Pi 5+, Radxa Rock 5B, Khadas Edge2 etc. |
+| NVIDIA Jetson Orin Nano | Built-in | 40 TOPS | Expensive — you pay for the GPU whether you need it or not |
+
+---
+
+# What can you actually do with it?
+
+- Real-time object and person detection — YOLOv8 at 30fps+ on Hailo
+- Local speech-to-text — Whisper, no cloud, no subscription
+- Home Assistant local voice — fully offline, no privacy concerns
+- Small LLMs via Ollama or llama.cpp on ARM64 — Llama 3.2 3B, Phi-3 Mini run, slowly but they run
+- Home security camera with on-device inference — no footage leaving your network
+
+Software stack maturity varies — Hailo+RPi 5 is the most polished option today, Rockchip RKNN toolkit is functional but rougher around the edges
+
+---
+
 # Popular Brands - honorable mentions
 
-- Intel NUC (no more)
+- Intel NUC (Next Unit of Computing)
 	- ASRock NUC BOX
 	- Simply NUC
 	- Minisforum
@@ -742,6 +834,20 @@ Or in plain english, they're getting really useful - not just a niche.
 	- Zotac ZBOX Pico
 	- Gigabyte BRIX
 	- Beelink
+
+---
+<!-- _class: invert with-right-image -->
+# The NUC that was - to the NUC of today
+
+<img class="slide-image" style="left:62%; top:12%; width:35%; height:38%; object-fit:contain" src="../pictures/Geekom%20NUC.png" />
+<img class="slide-image" style="left:62%; top:54%; width:35%; height:38%; object-fit:contain" src="../pictures/SuperMicro%20NUC.png" />
+
+- INTEL discountinued NUC in July 2023
+- Passed the product and trademarks to ASUS
+  - Manufactors ASUS NUC - Replacing Gen10-13
+- Other manufactors producing similar mini PCs
+	- Geekom: GEEKOM IT12 Mini PC (Intel i7)
+	- Supermicro SYS-E100-13AD-*
 
 ---
 
