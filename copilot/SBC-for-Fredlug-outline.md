@@ -288,6 +288,13 @@ section.with-collage > p {
 .brand-meta strong {
 	font-weight: 700;
 }
+
+footer {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: calc(100% - 4em);
+}
 </style>
 
 <!-- _class: invert lead -->
@@ -680,6 +687,24 @@ Or in plain english, they're getting really useful - not just a niche.
 
 ---
 
+# Vendor ecosystem risk
+
+- **Support longevity** — some boards get firmware and kernel updates for 2–3 years, then go quiet
+- **Documentation** — quality ranges from excellent (RPi) to sparse PDFs written in Chinese
+- **Reach** — many budget vendors (Orange Pi, Banana Pi, Rock Pi) are Chinese companies; forums, wikis, and support channels may be slow or inaccessible outside China
+- **Supply chain** — availability can disappear suddenly; cases, accessories, and spare parts often follow
+
+<!--
+Longevity examples to mention:
+- Banana Pi BPI-M1 (2014): community largely moved on within 2–3 years; mainline kernel support lagged for years
+- Orange Pi One/PC (2015–16): manufacturer pivoted to newer models quickly; original boards left with minimal updates
+- Rockchip RK3188 boards (2013–14): driver and firmware support ended abruptly as Rockchip moved to RK3288/RK3399
+- Contrast: Raspberry Pi Foundation has committed to long-term support — RPi 4 (2019) still fully supported in 2026
+- BeagleBone Black (2013) still receives kernel updates — open hardware and TI backing helped
+-->
+
+---
+
 # What to look for when comparing
 
 - More boards now include NPUs for AI acceleration
@@ -714,17 +739,24 @@ Or in plain english, they're getting really useful - not just a niche.
 ---
 # It's not just the board
 
-![bg right:35% w:400](../pictures/OrangePi5Plus.jpg)
+![bg vertical right:35% width:400px A Raspberry PI5 Powersupply](../pictures/rpi5-powersupply.jpg)
+![bg width:400px](../pictures/sdcard-rpi.jpg)
 
 ## You'll need more to just use it
 - Keyboard/Mouse
 - Monitor (HDMI)
-- Powersupply
-- High performing SDCard (not the cheap ones)
+- Power supply
+- High performing SD card (not the cheap ones)
+
+---
+
+# It's not just the board
+
+![bg right:35% width:400px](../pictures/emmc.jpg)
 
 ## Optional but good to have
 - M.2 NVMe
-- eMMC (instead of sdcard)
+- eMMC (instead of SD card)
 - WiFi module
 - Case
 - Real time clock
@@ -732,9 +764,19 @@ Or in plain english, they're getting really useful - not just a niche.
 <!-- I bought this "$150" Orange Pi 5 Plus for close to $500 with case, NVMe, wifi etc. Be careful when comparing price and features! -->
 
 ---
-<!--
-.footer: https://www.dell.com/en-us/shop/wyse-endpoints-and-software/wyse-5070-thin-client/spd/wyse-5070-thin-client
--->
+
+# It's not just the board
+
+![bg right:35% width:400px](../pictures/OrangePi5Plus.jpg)
+
+## Cases, cooling, and the physical ecosystem
+- Off-the-shelf cases vary widely — popular boards (RPi, Orange Pi 5) have many options; niche boards often have none
+- Active cooling matters — some boards throttle under load without a heatsink or fan
+- 3D-printed cases widely available on Printables and Thingiverse for popular boards
+- Factor physical ecosystem costs in when comparing board prices
+
+---
+<!-- _footer: https://www.dell.com/en-us/shop/wyse-endpoints-and-software/wyse-5070-thin-client/spd/wyse-5070-thin-client -->
 # Popular SBCs are staying high
 
 ![bg right:40% width:500](../pictures/Wyse%205070.png)
@@ -836,11 +878,11 @@ Software stack maturity varies — Hailo+RPi 5 is the most polished option today
 	- Beelink
 
 ---
-<!-- _class: invert with-right-image -->
+<!-- _class: invert -->
 # The NUC that was - to the NUC of today
 
-<img class="slide-image" style="left:62%; top:12%; width:35%; height:38%; object-fit:contain" src="../pictures/Geekom%20NUC.png" />
-<img class="slide-image" style="left:62%; top:54%; width:35%; height:38%; object-fit:contain" src="../pictures/SuperMicro%20NUC.png" />
+![bg right vertical](../pictures/Geekom%20NUC.png)
+![bg right](../pictures/SuperMicro%20NUC.png)
 
 - INTEL discontinued NUC in July 2023
 - Passed the product and trademarks to ASUS
