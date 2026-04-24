@@ -33,8 +33,7 @@ section h1 {
 	font-size: 1.2em;
 	line-height: 1.2;
 	white-space: nowrap;
-	overflow: hidden;
-	text-overflow: clip;
+	overflow: visible;
 	z-index: 3;
 }
 
@@ -104,6 +103,7 @@ section th {
 section.dense-table table {
 	font-size: 0.7em;
 	table-layout: fixed;
+	margin-top: -0.5em;
 }
 
 section.dense-table th,
@@ -505,7 +505,7 @@ Or in plain english, they're getting really useful - not just a niche.
 - Micro-controllers can often be confused for SBCs, but they are not
 <br/>
 - Very small memory footprint, often with no OS
-- Processors are extremely simple and slow by comparison
+- Microcontrollers are extremely simple (when compared) and slow by comparison
 - Often built to do one task, and only one task
 - No storage device except for a small onboard nonvolatile memory area
 - An ESP32 may have only a few MB total, while many SBCs start at several GB of RAM
